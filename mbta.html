@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MBTA Sign Redesign | Vanessa Iffih</title>
+  <meta name="description" content="Case study: redesigning MBTA station signs so riders can match a train on the sign to the same train in the MBTA Go app.">
+  <meta property="og:title" content="MBTA Sign Redesign | Vanessa Iffih">
+  <meta property="og:description" content="Case study: redesigning MBTA station signs so riders can match a train on the sign to the same train in the MBTA Go app.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/archivo-narrow.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <aside class="sidebar">
+    <a class="logo" href="index.html"><img src="assets/img/logo-vi.webp" width="440" height="371" alt="Vanessa Iffih, home"></a>
+    <p class="byline">CS &amp; Design @ Northeastern University ’28. Specializing in Interaction Design with special interest in product and brand design.</p>
+    <button class="toc-toggle" aria-expanded="false" aria-controls="toc">Contents</button>
+    <nav class="toc" id="toc" aria-label="Contents">
+      <div class="toc-group"><h2><a href="index.html#work">Work</a></h2><ul><li><a href="index.html#cobt">Change One Big Thing</a></li><li><a href="index.html#bucknell">Bucknell Humanities Center</a></li><li><a href="mbta.html" aria-current="page">MBTA Sign Redesign</a><ul class="sub"><li><a href="#problem">The Problem</a></li><li><a href="#codes">Train Codes to QR Codes</a></li><li><a href="#second-sign">A Second Sign Concept</a></li><li><a href="#next">Next Steps</a></li></ul></li></ul></div>
+      <div class="toc-group"><h2><a href="index.html#code">Code</a></h2><ul><li><a href="index.html#tracker">assignment tracker</a></li><li><a href="index.html#dorm-chef">dorm chef</a></li><li><a href="index.html#this-site">this website</a></li></ul></div>
+      <div class="toc-group"><h2><a href="index.html#experience">Experience</a></h2><ul><li><a href="index.html#marine-layer">Marine Layer</a></li><li><a href="index.html#humanities-intern">Humanities Center intern</a></li></ul></div>
+      <div class="toc-group"><h2><a href="index.html#about">About</a></h2><ul><li><a href="index.html#about-me">about me</a></li><li><a href="index.html#skills">skills and courses</a></li></ul></div>
+      <div class="toc-group talk"><h2>Let’s talk!</h2><ul>
+        <li><a href="assets/Vanessa-Iffih-Resume.pdf" target="_blank" rel="noopener">resume ↗</a></li>
+        <li><a href="https://www.linkedin.com/in/vanessaiffih" target="_blank" rel="noopener">linkedin ↗</a></li>
+        <li><a href="mailto:iffihvanessa@gmail.com">email ↗</a></li>
+      </ul></div>
+    </nav>
+  </aside>
+
+  <div class="page" id="top">
+    <nav class="topnav" aria-label="Sections"><ul><li><a href="index.html#work">Work</a></li><li><a href="index.html#code">Code</a></li><li><a href="index.html#experience">Experience</a></li><li><a href="index.html#about">About</a></li></ul></nav>
+    <main class="content" id="main">
+
+      <header class="case-head">
+        <h1>MBTA Sign Redesign</h1>
+        <p class="subtitle">Helping riders connect station signs to the MBTA Go app.</p>
+        <dl class="case-facts"><div><dt>role</dt><dd>designer</dd></div><div><dt>context</dt><dd>class project, Northeastern</dd></div><div><dt>deliverable</dt><dd>interactive prototypes</dd></div><div><dt>when</dt><dd>Nov to Dec 2025</dd></div></dl>
+      </header>
+
+      <section class="case-section" id="problem">
+        <h2>The Problem</h2>
+        <p>I worked on this project in my first few months after moving to Boston, while I was still learning to plan routes. I usually knew which line I needed, but I had trouble matching what I saw in the MBTA Go app to what appeared on the station screens.</p>
+        <p>A sign might say a train toward Oak Grove was ten minutes away, and I could not tell whether it was the one I wanted. It was also hard to follow arrival times before paying the fare and entering the station.</p>
+        <h3>The goal</h3>
+        <p>A simple way to link what a sign says, or where a map shows a train heading, to that exact train in the app, so riders can watch it approach.</p>
+        <div class="figures">
+          <figure class="figure"><button type="button" aria-label="Enlarge: Overhead sign concept: each train gets a numbered code, with QR codes linking to the MBTA Go app and website."><img src="assets/img/mbta-overhead-sign.webp" width="1280" height="720" alt="Ruggles overhead sign listing arrivals, each with a unique train code, plus QR codes for the MBTA Go app and website" loading="lazy"></button><figcaption>Overhead sign concept: each train gets a numbered code, with QR codes linking to the MBTA Go app and website.</figcaption></figure>
+          <figure class="figure narrow"><button type="button" aria-label="Enlarge: Detail: route codes and QR codes at the bottom of the sign."><img src="assets/img/mbta-sign-detail.webp" width="689" height="174" alt="Detail of route codes and two QR codes at the bottom of the sign" loading="lazy"></button><figcaption>Detail: route codes and QR codes at the bottom of the sign.</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="case-section" id="codes">
+        <h2>Train Codes to QR Codes</h2>
+        <h3>The idea</h3>
+        <p>My first idea was to give every train a unique code, but codes alone would be hard for new riders to understand at a glance. I added QR codes to the signs so that anyone unsure what to do can simply scan one.</p>
+        <h3>The solution</h3>
+        <p>I built high-fidelity interactive prototypes of in-station signs around a train tracking system. Riders follow their train in the MBTA Go app, and each QR code leads to the app download or a web version.</p>
+        <h3>Testing</h3>
+        <p>I walked three people through the on-screen prototype: two classmates who were also new to Boston after transferring, and one visitor from the suburbs who rarely travels into the city. They responded positively to the design overall.</p>
+        <div class="figures">
+          <figure class="figure"><button type="button" aria-label="Enlarge: App screens: Track a Route, enter a route code, and follow the train approaching Ruggles."><img src="assets/img/mbta-app-screens.webp" width="1284" height="812" alt="Three app screens: Nearby Transit with a Track a Route button, a route code entry field, and a train approaching Ruggles" loading="lazy"></button><figcaption>App screens: Track a Route, enter a route code, and follow the train approaching Ruggles.</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="case-section" id="second-sign">
+        <h2>A Second Sign Concept</h2>
+        <h3>Why a second sign</h3>
+        <p>While I was working on this project, the MBTA began installing new eye-level signs with a dark rim at a few stations. I wanted to show how my idea could work alongside them.</p>
+        <h3>Two signs, one system</h3>
+        <p>The first design is for the overhead signs found at each station, and this one is for the eye-level signs. Both are meant to work within existing infrastructure rather than replace it.</p>
+        <h3>What it shows</h3>
+        <p>This taller layout groups trains by service: inbound commuter rail, outbound commuter rail, and the Orange Line. Each row lists the line, destination, departure time, and the train’s code, so riders can match a train on the sign to the same train in the app.</p>
+        <div class="figures two">
+          <figure class="figure"><button type="button" aria-label="Enlarge: Eye-level sign concept for stations with commuter rail service."><img src="assets/img/mbta-eye-level-sign.webp" width="977" height="1096" alt="Eye-level Ruggles sign grouping inbound commuter rail, outbound commuter rail, and Orange Line trains, each with a code" loading="lazy"></button><figcaption>Eye-level sign concept for stations with commuter rail service.</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="case-section" id="next">
+        <h2>Next Steps</h2>
+        <p>With more time, I would design mockups of the corresponding app and website, so the full path from sign to screen is shown.</p>
+      </section>
+
+      <a class="next-case" href="change-one-big-thing.html"><span>Next case study</span><strong>Change One Big Thing</strong></a>
+
+
+      <footer class="footer">© <span data-year>2026</span> Vanessa Iffih. Designed and built by me in Boston.</footer>
+    </main>
+  </div>
+  <dialog class="lightbox" aria-label="Enlarged image">
+    <img src="" alt="">
+    <div class="lightbox-bar"><span class="lightbox-caption"></span><a class="lightbox-link" target="_blank" rel="noopener" hidden>view the prototype in Figma ↗</a><button type="button" data-close>Close</button></div>
+  </dialog>
+</body>
+</html>

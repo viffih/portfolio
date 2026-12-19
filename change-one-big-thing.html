@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Change One Big Thing | Vanessa Iffih</title>
+  <meta name="description" content="Case study: a shorter task flow for sorting Amazon cart items into lists, shaped by feedback from frequent Amazon shoppers.">
+  <meta property="og:title" content="Change One Big Thing | Vanessa Iffih">
+  <meta property="og:description" content="Case study: a shorter task flow for sorting Amazon cart items into lists, shaped by feedback from frequent Amazon shoppers.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/archivo-narrow.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <aside class="sidebar">
+    <a class="logo" href="index.html"><img src="assets/img/logo-vi.webp" width="440" height="371" alt="Vanessa Iffih, home"></a>
+    <p class="byline">CS &amp; Design @ Northeastern University ’28. Specializing in Interaction Design with special interest in product and brand design.</p>
+    <button class="toc-toggle" aria-expanded="false" aria-controls="toc">Contents</button>
+    <nav class="toc" id="toc" aria-label="Contents">
+      <div class="toc-group"><h2><a href="index.html#work">Work</a></h2><ul><li><a href="change-one-big-thing.html" aria-current="page">Change One Big Thing</a><ul class="sub"><li><a href="#empathize">Empathize</a></li><li><a href="#define">Define</a></li><li><a href="#ideate">Ideate, Prototype, Test</a></li><li><a href="#final">Final Solution</a></li></ul></li><li><a href="index.html#bucknell">Bucknell Humanities Center</a></li><li><a href="index.html#mbta">MBTA Sign Redesign</a></li></ul></div>
+      <div class="toc-group"><h2><a href="index.html#code">Code</a></h2><ul><li><a href="index.html#tracker">assignment tracker</a></li><li><a href="index.html#dorm-chef">dorm chef</a></li><li><a href="index.html#this-site">this website</a></li></ul></div>
+      <div class="toc-group"><h2><a href="index.html#experience">Experience</a></h2><ul><li><a href="index.html#marine-layer">Marine Layer</a></li><li><a href="index.html#humanities-intern">Humanities Center intern</a></li></ul></div>
+      <div class="toc-group"><h2><a href="index.html#about">About</a></h2><ul><li><a href="index.html#about-me">about me</a></li><li><a href="index.html#skills">skills and courses</a></li></ul></div>
+      <div class="toc-group talk"><h2>Let’s talk!</h2><ul>
+        <li><a href="assets/Vanessa-Iffih-Resume.pdf" target="_blank" rel="noopener">resume ↗</a></li>
+        <li><a href="https://www.linkedin.com/in/vanessaiffih" target="_blank" rel="noopener">linkedin ↗</a></li>
+        <li><a href="mailto:iffihvanessa@gmail.com">email ↗</a></li>
+      </ul></div>
+    </nav>
+  </aside>
+
+  <div class="page" id="top">
+    <nav class="topnav" aria-label="Sections"><ul><li><a href="index.html#work">Work</a></li><li><a href="index.html#code">Code</a></li><li><a href="index.html#experience">Experience</a></li><li><a href="index.html#about">About</a></li></ul></nav>
+    <main class="content" id="main">
+
+      <header class="case-head">
+        <h1>Change One Big Thing</h1>
+        <p class="subtitle">A shorter task flow for sorting Amazon cart items into lists.</p>
+        <dl class="case-facts"><div><dt>role</dt><dd>designer</dd></div><div><dt>context</dt><dd>class project, ARTG 2400: Interaction Design Principles</dd></div><div><dt>deliverable</dt><dd>prototype</dd></div><div><dt>when</dt><dd>Fall 2026</dd></div></dl>
+      </header>
+
+      <section class="case-section" id="empathize">
+        <h2>Empathize</h2>
+        <h3>The problem</h3>
+        <p>Amazon shoppers reviewing the items in their cart want to separate essentials from products they’ll purchase later. Currently, the cluttered UI and high-effort task flow leave users throwing items into a giant, unorganized “Saved for later” list.</p>
+        <h3>The audience</h3>
+        <p>Frequent Amazon shoppers who are reviewing their cart before checking out.</p>
+        <div class="figures two">
+          <figure class="figure"><button type="button" aria-label="Enlarge: The cart as it is today: one “Saved for later” list holds everything."><img src="assets/img/cobt-original-cart.webp" width="1200" height="1122" alt="The original Amazon shopping cart, with one item in the cart and a long Saved for later list below it" loading="lazy"></button><figcaption>The cart as it is today: one “Saved for later” list holds everything.</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="case-section" id="define">
+        <h2>Define</h2>
+        <h3>The initial interaction flow</h3>
+        <ol class="flow"><li><span class="flow-step">Goal</span>Narrow Amazon cart down to essentials.</li><li><span class="flow-step">Cue</span>“Save for later” link in each item card.</li><li><span class="flow-step">Action</span>Click “Save for later”.</li><li><span class="flow-step">Response</span>Item is added to “Saved for later” list.</li><li><span class="flow-step">Next action</span>Move on to next item in cart or checkout.</li></ol>
+        <h3>Sketches</h3>
+        <p>I marked up the existing Amazon cart page to find any friction points and distractions. Excess info and options that are already available at checkout, cluttered promotional offers around the price, and a “Compare with similar items” link that wasn’t very useful stood out to me. Each item card also included an “In Stock” tag, which seemed extraneous given out-of-stock items are automatically removed from the cart.</p>
+        <div class="figures">
+          <figure class="figure"><button type="button" aria-label="Enlarge: Marking up the existing item card."><img src="assets/img/cobt-sketch-markup.webp" width="1560" height="420" alt="Marked-up Amazon cart item with notes: excess info and options available at checkout, cluttered promotional offers, and Compare with similar items marked not very useful" loading="lazy"></button><figcaption>Marking up the existing item card.</figcaption></figure>
+        </div>
+        <h3>Existing precedents</h3>
+        <p>Amazon already lets shoppers sort items into lists, but only from the “Saved for later” section below the cart, where each saved item has an “Add to list” link. Getting an item into a specific list means saving it for later first, then finding it again below the cart.</p>
+      </section>
+
+      <section class="case-section" id="ideate">
+        <h2>Ideate, Prototype, Test</h2>
+        <h3>My intervention</h3>
+        <p>To create a shorter task flow for sorting items into unique lists, I added an “Add to list” link to the in-cart item cards. I replaced the existing “Compare with similar items” link given I’ve found the “Compare” feature to be mostly unused in my Amazon shopping experience history. I also trimmed the rest of the content on each item card, removing some of the cluttered promotional offers surrounding the price and the excess info and options below each item name. These changes simplified the cluttered UI, while shortening the task flow for adding items to a list.</p>
+        <ol class="flow"><li><span class="flow-step">Goal</span>Narrow Amazon cart down to essentials.</li><li><span class="flow-step">Cue</span>“Add to list” link in each item card.</li><li><span class="flow-step">Action</span>Click “Add to list” and select a category.</li><li><span class="flow-step">Response</span>Item is added to the chosen list.</li><li><span class="flow-step">Next action</span>Move on to next item in cart or checkout.</li></ol>
+        <div class="figures">
+          <figure class="figure"><button type="button" aria-label="Enlarge: Proposal sketch: “Add to list” in place of “Compare with similar items,” with promotional content trimmed."><img src="assets/img/cobt-sketch-proposal.webp" width="1560" height="420" alt="Sketch of the trimmed item card, with Add to list written in where Compare with similar items used to be" loading="lazy"></button><figcaption>Proposal sketch: “Add to list” in place of “Compare with similar items,” with promotional content trimmed.</figcaption></figure>
+        </div>
+        <h3>User feedback</h3>
+        <p>After creating my initial sketches, I reached out to other frequent Amazon shoppers to get feedback on my proposed changes. The most common concern I saw raised was that the “Save for later” and “Add to list” options had similar functions. One shopper asked if they could just be combined into the same link.</p>
+        <p>While I agreed that this was a great suggestion, it raised the question of what to call this combined option. “Save for later” might imply that it went directly to the existing “Saved for later” collection, while “Add to list” doesn’t catch the eye as exactly the function a user is looking for.</p>
+        <div class="figures">
+          <figure class="figure"><button type="button" aria-label="Enlarge: The version shoppers reviewed, with both links side by side."><img src="assets/img/cobt-feedback-both.webp" width="1400" height="498" alt="Item card with both Save for later and Add to list links" loading="lazy"></button><figcaption>The version shoppers reviewed, with both links side by side.</figcaption></figure>
+        </div>
+        <h3>Iteration</h3>
+        <p>In the end, I mocked up both potential designs, and users preferred the intuitive style of the “Save for later” option.</p>
+        <div class="figures two">
+          <figure class="figure"><button type="button" aria-label="Enlarge: Option one: “Save for later.” Shoppers preferred this one."><img src="assets/img/cobt-option-save.webp" width="1400" height="498" alt="Item card with only a Save for later link" loading="lazy"></button><figcaption>Option one: “Save for later.” Shoppers preferred this one.</figcaption></figure>
+          <figure class="figure"><button type="button" aria-label="Enlarge: Option two: “Add to list.”"><img src="assets/img/cobt-option-list.webp" width="1400" height="498" alt="Item card with only an Add to list link" loading="lazy"></button><figcaption>Option two: “Add to list.”</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="case-section" id="final">
+        <h2>Final Solution</h2>
+        <h3>The prototype</h3>
+        <p>My final solution uses the IxD principles of visibility, affordance, and mapping to create a more intuitive, minimalist, and user-centered experience. My final prototype improves the visibility of the “Save for later” option by trimming other less necessary and distracting details on the item card.</p>
+        <p>The principles of mapping and affordance informed my retaining the “Save for later” title while expanding its functionality. The term “Save for later” more obviously maps to a user’s goal when sorting an item into an outside list, in comparison to the more technically obvious, but less user-centered “Add to list.”</p>
+        <ol class="flow"><li><span class="flow-step">Goal</span>Narrow Amazon cart down to essentials.</li><li><span class="flow-step">Cue</span>“Save for later” link in each item card.</li><li><span class="flow-step">Action</span>Click “Save for later” and select a list.</li><li><span class="flow-step">Response</span>Item is added to the chosen list.</li><li><span class="flow-step">Next action</span>Move on to next item in cart or checkout.</li></ol>
+        <div class="figures">
+          <figure class="figure" data-link="https://www.figma.com/proto/bECn2UwI2i2tSzmHjBY3EZ/Change-One-Big-Thing-Prototype?node-id=2-133&amp;viewport=70%2C148%2C0.53&amp;t=m6HJk99Z2wBSWXF6-1&amp;scaling=scale-down&amp;content-scaling=responsive&amp;starting-point-node-id=2%3A133&amp;page-id=0%3A1&amp;hotspot-hints=0"><button type="button" aria-label="Enlarge: The final prototype: the redesigned cart, with a trimmed item card."><img src="assets/img/cobt-laptop.webp" width="2100" height="1400" alt="The final prototype of the redesigned Amazon cart shown on a laptop: a trimmed item card with Delete, Save for later, and Share, above the Your Items section" loading="lazy"></button><figcaption>The final prototype: the redesigned cart, with a trimmed item card.</figcaption></figure>
+          <figure class="figure menu"><button type="button" aria-label="Enlarge: “Save for later” opens the shopper’s lists, with “Saved for later” at the top and an option to create a new list."><img src="assets/img/cobt-list-menu.webp" width="156" height="204" alt="List menu with Saved for later, School Supplies, Clothing, and Kitchen, plus Create new list" loading="lazy"></button><figcaption>“Save for later” opens the shopper’s lists, with “Saved for later” at the top and an option to create a new list.</figcaption></figure>
+        </div>
+        <h3>Future work</h3>
+        <p>With more time, I would use more stakeholder interviews and additional testing to inform what more changes to the Amazon cart checkout process to pursue.</p>
+      </section>
+
+      <a class="next-case" href="bucknell.html"><span>Next case study</span><strong>Bucknell Humanities Center Website</strong></a>
+
+
+      <footer class="footer">© <span data-year>2026</span> Vanessa Iffih. Designed and built by me in Boston.</footer>
+    </main>
+  </div>
+  <dialog class="lightbox" aria-label="Enlarged image">
+    <img src="" alt="">
+    <div class="lightbox-bar"><span class="lightbox-caption"></span><a class="lightbox-link" target="_blank" rel="noopener" hidden>view the prototype in Figma ↗</a><button type="button" data-close>Close</button></div>
+  </dialog>
+</body>
+</html>
